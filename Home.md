@@ -57,8 +57,10 @@ For getting song info and lyrics
 **Usage:**
 ```py
 >>>from blyrics import Package
->>> Package = Package()
+>>>Package = Package()
+>>>
 >>>song_info = Package.search_song(song='No Role Modelz')
+>>>
 >>>song_lyrics = song_info['Lyrics']
 >>>print(song_lyrics)
 ```

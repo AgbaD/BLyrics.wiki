@@ -56,7 +56,9 @@ For getting song info and lyrics
 
 **Usage:**
 ```py
->>>song_info = Package.search_song('No Role Modelz')
+>>>from blyrics import Package
+>>> Package = Package()
+>>>song_info = Package.search_song(song='No Role Modelz')
 >>>song_lyrics = song_info['Lyrics']
 >>>print(song_lyrics)
 ```
@@ -67,7 +69,7 @@ For saving song info
   - song_info: value returned by search_song
 
 ```py
->>>Package.save_song(song_info)
+>>>Package.save_song(song_info = song_info)
 Saving Complete...
 >>>
 ```
@@ -81,7 +83,7 @@ For getting artist info
 
 **Usage:**
 ```py
->>>artist_info = Package.search_artist('Cole')
+>>>artist_info = Package.search_artist(artist='Cole')
 >>>twitter = artist_info['Twitter Handle']
 >>>print(twitter)
 ```
@@ -92,7 +94,7 @@ For saving artist info
   - artist_info: value returned by search_artist
 
 ```py
->>>Package.save_artist(artist_info)
+>>>Package.save_artist(artist_info=artist_info)
 Saving Complete...
 >>>
 ```
@@ -107,7 +109,7 @@ For getting song annotations
 **Usage:**
 ```py
 >>>song_id = song_info['song_id']
->>>annotations = Package.get_annotations(song_id)
+>>>annotations = Package.get_annotations(song_id=song_id)
 ```
 
 #### get_articles_links():
@@ -132,7 +134,7 @@ For getting links and titles of articles currently on the genius home page
 ```py
 >>>headline = articles[0]
 >>>links = [v for v in headline.values()]
->>>article = Package.get_article(links[0])
+>>>article = Package.get_article(link=links[0])
 >>>print(article)
 ```
 
